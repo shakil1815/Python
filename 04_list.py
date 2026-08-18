@@ -9,6 +9,7 @@
 # list.append("ahmed")
 # print(type(num))
 # print(len(list))
+# print(list)
 
 # #List slicing :
 # print(list[:3])
@@ -28,11 +29,11 @@
 # l.insert(2,5)  ##list.insert(idx,element)
 # print(l)
 
-ls = [2,1,3,1]
-ls.remove(1)
-print(ls)
-ls.pop(0)
-print(ls)
+# ls = [2,1,3,1]
+# ls.remove(1)
+# print(ls)
+# ls.pop(0)
+# print(ls)
 
 ## Quesion- 1
 # movie=[]
@@ -52,10 +53,10 @@ print(ls)
 # print(movie)
 
 ## Question-2
-list3=['a','b','c','b','a']
-list3_copy=list3.copy()
-list3_copy.reverse()
-if(list3 == list3_copy):
-    print("Plaindrome")
-else:
-    print("Not plaindrome")
+# list3=['a','b','c','b','a']
+# list3_copy=list3.copy()
+# list3_copy.reverse()
+# if(list3 == list3_copy):
+#     print("Plaindrome")
+# else:
+#     print("Not plaindrome")

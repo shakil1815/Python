@@ -1,8 +1,8 @@
-i=0
-n=int(input("enter how many time you want print: "))
-while (i <= n):
-    print("hello")
-    i += 1
+# i=0
+# n=int(input("enter how many time you want print: "))
+# while (i <= n):
+#     print("hello")
+#     i += 1
 
 
 # i=0

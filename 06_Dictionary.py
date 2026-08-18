@@ -45,8 +45,8 @@ student={
 # print(student.get("name"))  # vul key dile none dibe jeta programming jonno valo 
 # print("\n")
 
-# student.update({"city":"dhaka"})
-# print(student)
+student.update({"city":"dhaka"})
+print(student)
 ## or 2nd process
 # new_dict={"city":"dhaka"}
 # student.update(new_dict)
