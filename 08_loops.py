@@ -9,7 +9,7 @@
 # list=["Hello,","I'am Shakil.", "My number is:","01302912650"]
 # while (i < len(list)):
 #     print(list[i])
-#     i += 1
+    # i += 1
 
 
 # # Ques-1
